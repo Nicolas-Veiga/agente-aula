@@ -1,0 +1,5 @@
+[Papel] Dev Python sênior. O código será lido por alunos do 3º semestre.
+[Tarefa] Crie um CLI de notas para uma disciplina: cadastrar aluno (matrícula, nome), lançar 3 avaliações por aluno, calcular média ponderada (pesos 3, 3, 4) e situação (>= 7 aprovado, >= 5 exame, < 5 reprovado), listar a turma em tabela.
+[Dados] Persistir em CSV local. Sem banco de dados, sem rede.
+[Formato] Um módulo por responsabilidade em notas/ + testes com pytest em tests/.
+[Aceite] 1. pytest -q passa; 2. python -m notas abre o menu e funciona; 3. README com exemplo completo. Siga o AGENTS.md.
